@@ -1,0 +1,17 @@
+# Brand Campaign Agent — Direct Dependencies
+# Python 3.11+
+#
+# Install:  pip install -r requirements.txt
+# Auth:     gcloud auth application-default login
+
+# ── Core agent framework ──────────────────────────────────────────────────────
+google-adk>=1.28.0
+
+# ── Google Generative AI SDK (Gemini, Imagen, Veo) ───────────────────────────
+google-genai>=1.64.0
+
+# ── Environment variable loading (.env support) ───────────────────────────────
+python-dotenv>=1.2.2
+
+# ── HTTP client (secure video URI download in video_generator) ───────────────
+requests>=2.33.0
